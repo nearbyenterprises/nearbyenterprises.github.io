@@ -174,6 +174,10 @@
         .checks li { position: relative; padding-left: 1.5rem; text-align: left; }
         .checks li::before { content: "\2713"; position: absolute; left: 0; font-weight: 700; color: var(--purple-btn); }
         .panel-help .checks li::before { color: var(--pink-dark); }
+        .panel-more { margin-top: 1.25rem; font-size: 1rem; }
+        .panel-more a { color: var(--purple-btn); font-weight: 600; text-underline-offset: 3px; }
+        .panel-more a:hover { color: var(--purple-dark); }
+        .panel-more .sep { margin: 0 .5rem; color: var(--text-light); }
 
         /* ---------- How it works (one row) ---------- */
         .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; align-items: start; }
@@ -368,6 +372,7 @@
                             <li>Choose which contact details are visible</li>
                             <li>Work directly with your neighbours, on your terms</li>
                         </ul>
+                        <p class="panel-more"><a href="offer-services.html" data-umami-event="Offer services click" data-umami-event-location="homepage panel">More about offering your services</a><span class="sep" aria-hidden="true">&middot;</span><a href="offer-services-uk.html" hreflang="uk" lang="uk" data-umami-event="Language switch click" data-umami-event-location="homepage panel">Читати українською</a></p>
                     </div>
                     <div class="steps">
                         <div class="step">
@@ -400,6 +405,7 @@
                             <li>Check ratings and reviews from neighbours</li>
                             <li>Contact people directly</li>
                         </ul>
+                        <p class="panel-more"><a href="find-help.html" data-umami-event="Find help click" data-umami-event-location="homepage panel">More about finding help</a></p>
                     </div>
                     <div class="steps">
                         <div class="step">
@@ -443,6 +449,7 @@
                     <li><strong>Senior care</strong><span>companionship, errands, rides to appointments</span></li>
                     <li><strong>Tech &amp; career help</strong><span>computer help, resume writing, admin support</span></li>
                 </ul>
+                <p class="panel-more" style="text-align:center;margin-top:1.75rem"><a href="services.html" data-umami-event="Services click" data-umami-event-location="homepage services">See all services</a></p>
             </div>
         </section>
 
@@ -484,11 +491,16 @@
 
     <footer>
         <div class="links">
+            <a href="offer-services.html" data-umami-event="Offer services click" data-umami-event-location="footer">Offer services</a>
+            <a href="find-help.html" data-umami-event="Find help click" data-umami-event-location="footer">Find help</a>
+            <a href="services.html" data-umami-event="Services click" data-umami-event-location="footer">Services</a>
+            <a href="faq.html" data-umami-event="FAQ click" data-umami-event-location="footer">FAQ</a>
+            <a href="contact.html" data-umami-event="Contact click" data-umami-event-location="footer">Contact</a>
+        </div>
+        <div class="links">
             <a href="privacy.html" data-umami-event="Privacy Policy click" data-umami-event-location="footer">Privacy Policy</a>
             <a href="child_safety_policy.html" data-umami-event="Child Safety Policy click" data-umami-event-location="footer">Child Safety Policy</a>
             <a href="delete_account.html" data-umami-event="Delete Account click" data-umami-event-location="footer">Delete Account</a>
-            <!-- TODO: swap for a custom-domain address when ready -->
-            <a href="mailto:nearby.feedback@gmail.com" data-umami-event="Contact click" data-umami-event-location="footer">Contact</a>
         </div>
         <small>&copy; 2026 Nearby Village. All rights reserved.</small>
     </footer>

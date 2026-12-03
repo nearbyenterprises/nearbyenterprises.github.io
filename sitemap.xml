@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://nearbyvillage.ca/</loc></url>
+  <url><loc>https://nearbyvillage.ca/services.html</loc></url>
+  <url><loc>https://nearbyvillage.ca/offer-services.html</loc></url>
+  <url><loc>https://nearbyvillage.ca/offer-services-uk.html</loc></url>
+  <url><loc>https://nearbyvillage.ca/find-help.html</loc></url>
+  <url><loc>https://nearbyvillage.ca/faq.html</loc></url>
+  <url><loc>https://nearbyvillage.ca/contact.html</loc></url>
   <url><loc>https://nearbyvillage.ca/privacy.html</loc></url>
   <url><loc>https://nearbyvillage.ca/child_safety_policy.html</loc></url>
   <url><loc>https://nearbyvillage.ca/delete_account.html</loc></url>
