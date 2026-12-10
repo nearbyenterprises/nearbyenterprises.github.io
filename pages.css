@@ -99,3 +99,19 @@ dialog#notify .status { min-height: 1.4em; margin: -.25rem 0 .75rem; font-size: 
 dialog#notify .done { display: none; text-align: center; padding: .5rem 0; }
 dialog#notify.sent .done { display: block; }
 dialog#notify.sent form, dialog#notify.sent .intro { display: none; }
+
+/* Notice callout (gold, so it reads as a note and not an error) */
+.callout.callout-notice { background: #FFF7DC; border: 1.5px solid #B8860B; border-left: 1.5px solid #B8860B; border-radius: 10px; margin: 2rem 0 0; }
+
+/* About page spacing */
+.page-head .lead { margin-bottom: calc(.9rem + .234 * clamp(2rem, 4.5vw, 2.8rem)); }
+.page-head-tight .lead { margin-bottom: 0; }
+.page-head.page-head-tight { padding-bottom: calc(3.9rem + .234 * clamp(2rem, 4.5vw, 2.8rem)); }
+.about-end { padding-bottom: .75rem; }
+@media (max-width: 800px) { .doc-card .about-end { padding-bottom: 1.5rem; } }
+
+/* Space between a section heading and the cards or chips under it */
+.doc-card h2 + .more-links, .doc-card h2 + .jump { margin-top: 1.25rem; }
+
+/* Same space above and below the founder block */
+.doc-card .founder + h2 { margin-top: 1.8rem; }
