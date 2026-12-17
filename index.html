@@ -79,12 +79,47 @@
             backdrop-filter: blur(8px);
             border-bottom: 1px solid #E6E3F7;
         }
-        .nav-inner { display: flex; align-items: center; justify-content: space-between; padding: .8rem 1.5rem; max-width: 1100px; margin: 0 auto; }
-        .brand { font-weight: 700; font-size: 1.25rem; color: var(--purple-dark); text-decoration: none; letter-spacing: -0.02em; }
-        .nav-links { display: flex; align-items: center; gap: 1.75rem; }
-        .nav-links a { text-decoration: none; color: var(--purple-dark); font-weight: 500; transition: color .2s ease; }
-        .nav-links a:not(.btn):hover { color: var(--pink-dark); }
-        .nav-links .btn { color: #fff; padding: .55rem 1.25rem; font-size: .95rem; border-radius: 12px; }
+        .nav-inner { display: flex; align-items: center; gap: 1.25rem; padding: .8rem 1.5rem; max-width: 1100px; margin: 0 auto; }
+        .brand { margin-right: auto; font-weight: 700; font-size: 1.25rem; color: var(--purple-dark); text-decoration: none; letter-spacing: -0.02em; white-space: nowrap; }
+        .nav-links { display: flex; align-items: center; gap: 1.25rem; }
+        .nav-links a, .nav-lang { text-decoration: none; color: var(--purple-dark); font-weight: 500; transition: color .2s ease; white-space: nowrap; }
+        .nav-links a:hover, .nav-lang:hover { color: var(--pink-dark); }
+        .nav-links a[aria-current="page"] { color: var(--pink-dark); font-weight: 600; }
+        .nav-lang { color: var(--purple-btn); }
+        .nav-cta { color: #fff; white-space: nowrap; }
+        .nav-toggle { display: none; width: 2.6rem; height: 2.6rem; border: 2px solid #E6E3F7; border-radius: 12px; background: #fff; cursor: pointer; padding: 0; position: relative; flex: none; }
+        .nav-toggle span, .nav-toggle span::before, .nav-toggle span::after { position: absolute; left: 50%; width: 1.1rem; height: 2px; margin-left: -.55rem; background: var(--purple-dark); border-radius: 2px; transition: transform .2s ease, opacity .2s ease; content: ""; }
+        .nav-toggle span { top: 50%; margin-top: -1px; }
+        .nav-toggle span::before { top: -6px; left: 0; margin-left: 0; }
+        .nav-toggle span::after { top: 6px; left: 0; margin-left: 0; }
+        nav.open .nav-toggle span { background: transparent; }
+        nav.open .nav-toggle span::before { transform: translateY(6px) rotate(45deg); }
+        nav.open .nav-toggle span::after { transform: translateY(-6px) rotate(-45deg); }
+        .nav-toggle:focus-visible { outline: 3px solid var(--purple-light); outline-offset: 2px; }
+
+        .btn.nav-cta { padding: .55rem 1.25rem; font-size: .95rem; border-radius: 12px; }
+        @media (max-width: 1240px) { nav .lbl-long { display: none; } nav .lbl-short { display: inline; } }
+
+        @media (max-width: 1120px) {
+            .nav-toggle { display: block; }
+            .nav-links {
+                display: none; position: absolute; top: 100%; left: 0; right: 0;
+                flex-direction: column; align-items: stretch; gap: 0;
+                background: #F7F4FF; border-bottom: 1px solid #E6E3F7;
+                box-shadow: 0 12px 24px rgba(46, 49, 146, 0.12);
+                padding: .4rem 1.5rem 1rem;
+            }
+            nav.open .nav-links { display: flex; }
+            .nav-links a { display: block; padding: .85rem .25rem; font-size: 1.05rem; border-bottom: 1px solid #ECE8FA; }
+            .nav-links a:last-child { border-bottom: none; }
+        }
+        @media (max-width: 480px) {
+            .nav-inner { gap: .6rem; padding-left: 1rem; padding-right: 1rem; }
+            .nav-links { padding-left: 1rem; padding-right: 1rem; }
+            .brand { font-size: 1.15rem; }
+            .btn.nav-cta { padding: .5rem .85rem; font-size: .9rem; }
+            .nav-lang { font-size: .95rem; }
+        }
 
         /* ---------- Buttons (same shape as the app) ---------- */
         .btn {
@@ -262,7 +297,6 @@
 
         /* ---------- Responsive ---------- */
         @media (max-width: 800px) {
-            .nav-links a:not(.btn) { display: none; }
             .hero { padding: 2.5rem 0 3.5rem; }
             .hero-grid { grid-template-columns: 1fr; gap: 2rem; }
             .panel-intro { margin-bottom: 2rem; }
@@ -315,11 +349,17 @@
     <nav aria-label="Main">
         <div class="nav-inner">
             <a class="brand" href="/" data-umami-event="Brand click" data-umami-event-location="top bar">Nearby Village</a>
-            <div class="nav-links">
-                <a href="#get-started" data-umami-event="How it works click" data-umami-event-location="top bar">How it works</a>
+            <div class="nav-links" id="site-menu">
+                <a href="/offer-services.html" data-umami-event="Offer services click" data-umami-event-location="top bar">Offer services</a>
+                <a href="/find-help.html" data-umami-event="Find services click" data-umami-event-location="top bar">Find services</a>
+                <a href="/services.html" data-umami-event="Services click" data-umami-event-location="top bar">Services</a>
+                <a href="/faq.html" data-umami-event="FAQ click" data-umami-event-location="top bar">FAQ</a>
+                <a href="/about.html" data-umami-event="About click" data-umami-event-location="top bar">About</a>
+                <a href="/contact.html" data-umami-event="Contact click" data-umami-event-location="top bar">Contact</a>
                 <a class="nav-ios" href="#notify" data-notify data-umami-event="Get notified click" data-umami-event-location="top bar">iPhone user? Get notified</a>
-                <a class="btn btn-primary" data-app-link href="https://play.google.com/store/apps/details?id=com.rise.nearby" data-umami-event="Google Play click" data-umami-event-location="top bar"><span class="lbl-long">Get it on Google Play</span><span class="lbl-short">Get the app</span></a>
             </div>
+            <a class="btn btn-primary nav-cta" data-app-link href="https://play.google.com/store/apps/details?id=com.rise.nearby" data-umami-event="Google Play click" data-umami-event-location="top bar"><span class="lbl-long">Get it on Google Play</span><span class="lbl-short">Get the app</span></a>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Menu" data-umami-event="Menu toggle click" data-umami-event-location="top bar"><span></span></button>
         </div>
     </nav>
 
@@ -334,7 +374,7 @@
                     <p class="lead"><span class="nb">Got a skill? Neighbours nearby need it.</span> <span class="nb">List for free.</span></p>
                     <div class="tabs hero-tabs">
                         <a href="#for-talents" class="tab on" data-umami-event="I offer services click" data-umami-event-location="hero">I offer services</a>
-                        <a href="#for-help" class="tab" data-umami-event="I'm looking for help click" data-umami-event-location="hero">I'm looking for help</a>
+                        <a href="#for-help" class="tab" data-umami-event="I'm looking for services click" data-umami-event-location="hero">I'm looking for services</a>
                     </div>
                     <ul class="trust">
                         <li>Free to join</li>
@@ -355,12 +395,12 @@
             <div class="container">
                 <div class="section-head">
                     <h2>Two ways to be part of your village</h2>
-                    <p>Offer a skill, find help, or do both.</p>
+                    <p>Offer a skill, find services, or do both.</p>
                 </div>
 
                 <div class="tabs" role="tablist" aria-label="Choose how you'll use Nearby Village">
                     <button class="tab" role="tab" id="tab-talents" aria-controls="for-talents" aria-selected="true" type="button" data-umami-event="I offer services click" data-umami-event-location="mid page">I offer services</button>
-                    <button class="tab" role="tab" id="tab-help" aria-controls="for-help" aria-selected="false" type="button" data-umami-event="I'm looking for help click" data-umami-event-location="mid page">I'm looking for help</button>
+                    <button class="tab" role="tab" id="tab-help" aria-controls="for-help" aria-selected="false" type="button" data-umami-event="I'm looking for services click" data-umami-event-location="mid page">I'm looking for services</button>
                 </div>
 
                 <div class="panel panel-talent active" id="for-talents" role="tabpanel" aria-labelledby="tab-talents">
@@ -398,14 +438,14 @@
 
                 <div class="panel panel-help" id="for-help" role="tabpanel" aria-labelledby="tab-help">
                     <div class="panel-intro">
-                        <h3>Looking for help?</h3>
-                        <p>Find people nearby for everyday tasks and see who is in your neighbourhood before you reach out.</p>
+                        <h3>Looking for services?</h3>
+                        <p>Find people nearby for everyday tasks and see who is in your neighbourhood.</p>
                         <ul class="checks">
                             <li>Browse local talent in your area</li>
-                            <li>Check ratings and reviews from neighbours</li>
+                            <li>Choose how far you want to look</li>
                             <li>Contact people directly</li>
                         </ul>
-                        <p class="panel-more"><a href="find-help.html" data-umami-event="Find help click" data-umami-event-location="homepage panel">More about finding help</a></p>
+                        <p class="panel-more"><a href="find-help.html" data-umami-event="Find services click" data-umami-event-location="homepage panel">More about finding services</a></p>
                     </div>
                     <div class="steps">
                         <div class="step">
@@ -423,7 +463,7 @@
                         <div class="step">
                             <div class="phone"><img src="screens/talent.webp" alt="Nearby Village app talent profile with rating, offerings and contact options" loading="lazy" width="720" height="1234"></div>
                             <span class="step-num">3</span>
-                            <h3>Check ratings, then reach out</h3>
+                            <h3>Reach out</h3>
                             <p>Contact neighbours directly, on your terms.</p>
                         </div>
                     </div>
@@ -458,7 +498,7 @@
             <div class="container">
                 <div class="section-head">
                     <h2>Real neighbours, right nearby.</h2>
-                    <p>Nearby Village starts with where you live, so the help you need is minutes away.</p>
+                    <p>Nearby Village starts with where you live, so the services you need are minutes away.</p>
                 </div>
                 <div class="cards">
                     <div class="card">
@@ -492,7 +532,7 @@
     <footer>
         <div class="links">
             <a href="offer-services.html" data-umami-event="Offer services click" data-umami-event-location="footer">Offer services</a>
-            <a href="find-help.html" data-umami-event="Find help click" data-umami-event-location="footer">Find help</a>
+            <a href="find-help.html" data-umami-event="Find services click" data-umami-event-location="footer">Find services</a>
             <a href="services.html" data-umami-event="Services click" data-umami-event-location="footer">Services</a>
             <a href="faq.html" data-umami-event="FAQ click" data-umami-event-location="footer">FAQ</a>
             <a href="about.html" data-umami-event="About click" data-umami-event-location="footer">About</a>
@@ -661,5 +701,6 @@
         })();
     </script>
     <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "25209b9ceb5647c0b08dbc9ea81604d3"}'></script><!-- End Cloudflare Web Analytics -->
+    <script src="nav.js" defer></script>
 </body>
 </html>

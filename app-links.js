@@ -10,7 +10,7 @@
     var uk = (document.documentElement.lang || '').indexOf('uk') === 0;
 
     var T = uk ? {
-        banner: 'Скоро на iPhone.', bannerBtn: 'Отримати сповіщення', btn: 'Отримати сповіщення',
+        banner: 'Скоро на iPhone.', bannerBtn: 'Отримати сповіщення', btn: 'Отримати сповіщення', navBtn: 'Сповістити',
         title: 'Скоро на iPhone', intro: 'Ми повідомимо вас, щойно Nearby Village з’явиться в App Store.',
         label: 'Ваша електронна пошта', submit: 'Повідомити мене',
         fine: 'Ми надішлемо один лист, коли застосунок буде готовий, і більше нічого. Ви можете відписатися будь-коли. Дивіться нашу',
@@ -19,7 +19,7 @@
         thanks: 'Дякуємо. Ми надішлемо вам лист, щойно Nearby Village з’явиться в App Store.', close: 'Закрити', closeX: 'Закрити',
         tip: 'Кнопка не відкриває Google Play? Натисніть меню ⋯ і виберіть «Відкрити в браузері».'
     } : {
-        banner: 'Coming soon to iPhone.', bannerBtn: 'Get notified', btn: 'Get notified',
+        banner: 'Coming soon to iPhone.', bannerBtn: 'Get notified', btn: 'Get notified', navBtn: 'Get notified',
         title: 'Coming soon to iPhone', intro: 'We’ll let you know as soon as Nearby Village is available on the App Store.',
         label: 'Your email', submit: 'Notify me',
         fine: 'We’ll send one email when it’s ready, and nothing else. You can unsubscribe at any time. See our',
@@ -85,7 +85,7 @@
         /* Main buttons: Google Play / Get the app  ->  Get notified */
         document.querySelectorAll('[data-app-link]').forEach(function (a) {
             a.setAttribute('href', '#notify');
-            a.textContent = T.btn;
+            a.textContent = a.closest('nav') ? T.navBtn : T.btn;
             a.setAttribute('data-umami-event', 'Get notified click');
             a.addEventListener('click', openDialog);
         });

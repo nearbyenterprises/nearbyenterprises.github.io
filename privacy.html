@@ -25,11 +25,17 @@
     <nav aria-label="Main">
         <div class="nav-inner">
             <a class="brand" href="/" data-umami-event="Brand click" data-umami-event-location="top bar">Nearby Village</a>
-            <div class="nav-links">
-                <a href="/#get-started" data-umami-event="How it works click" data-umami-event-location="top bar">How it works</a>
+            <div class="nav-links" id="site-menu">
+                <a href="/offer-services.html" data-umami-event="Offer services click" data-umami-event-location="top bar">Offer services</a>
+                <a href="/find-help.html" data-umami-event="Find services click" data-umami-event-location="top bar">Find services</a>
+                <a href="/services.html" data-umami-event="Services click" data-umami-event-location="top bar">Services</a>
+                <a href="/faq.html" data-umami-event="FAQ click" data-umami-event-location="top bar">FAQ</a>
+                <a href="/about.html" data-umami-event="About click" data-umami-event-location="top bar">About</a>
+                <a href="/contact.html" data-umami-event="Contact click" data-umami-event-location="top bar">Contact</a>
                 <a class="nav-ios" href="/#notify" data-umami-event="Get notified click" data-umami-event-location="top bar">iPhone user? Get notified</a>
-                <a class="btn btn-primary" href="/#get-app" data-umami-event="Get the app click" data-umami-event-location="top bar">Get the app</a>
             </div>
+            <a class="btn btn-primary nav-cta" href="/#get-app" data-umami-event="Get the app click" data-umami-event-location="top bar">Get the app</a>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Menu" data-umami-event="Menu toggle click" data-umami-event-location="top bar"><span></span></button>
         </div>
     </nav>
 
@@ -53,12 +59,17 @@
                 <li><strong>Name (First and Last):</strong> To identify you within the service.</li>
                 <li><strong>Email Address:</strong> For account creation, authentication, and essential communication.</li>
                 <li><strong>Phone Number (Optional):</strong> As an optional contact method for other users should you create a talent profile. If you only browse, your phone number is never shown to other users.</li>
-                <li><strong>Street Address:</strong> To calculate your location and show you nearby talents. If you only browse, your address is never shown to other users. If you create a talent listing, your street name is displayed on your listing unless you choose to hide it, and your street number and unit number stay private unless you choose to share them.</li>
+                <li><strong>Postal Code:</strong> To place you in your neighbourhood and show you nearby talents. It is never shown to other users. Other users can see roughly how far a listing is from them.</li>
+                <li><strong>Street Address (Talents):</strong> Talents give a street address, and an apartment or unit number if they have one, before they publish a listing. It is never shown to other users unless the talent turns on the switch to show it; otherwise other users see only the city. We keep a standardized copy of it to help prevent fraud and duplicate accounts. If you delete your listing, we keep your street address so you can publish again without typing it. You can remove it at any time in Contact Info, and we then delete the standardized copy too. Customers are not asked for a street address.</li>
                 <li><strong>Business Name (Optional):</strong> For users who operate as a talent.</li>
+                <li><strong>About Me (Optional):</strong> A short description talents can add to their listing. It is shown to other users on the talent profile.</li>
                 <li><strong>Website and Social Links (Optional):</strong> Provided by talents to showcase their services and online presence.</li>
                 <li><strong>Profile Photo (Optional):</strong> Talents can choose to upload a photo, which is shown on their talent profile. Other users can also add a photo to their account, but it is never shown to other users.</li>
+                <li><strong>Offering Photos (Optional):</strong> Talents can add photos to their offerings. They are shown on the talent profile, including to visitors who are not signed in.</li>
+                <li><strong>Languages (Optional):</strong> Talents can list the languages they speak. They are shown on the talent profile, including to visitors who are not signed in.</li>
+                <li><strong>Price Requests (Optional):</strong> When you ask a talent for a price, we email them your message, first name, last initial and email address so they can reply to you.</li>
                 <li><strong>Ratings and Reviews (Optional):</strong> If you rate or review a talent, we collect your rating and comment. They are shown to other users with your first name, the first letter of your last name, and when the review was posted.</li>
-                <li><strong>Usage and Technical Information:</strong> How you use the app, search terms, crash reports, and basic device details, as described below.</li>
+                <li><strong>Usage and Technical Information:</strong> How you use the app, such as the talents you contact, search terms, your answers to questions about new features, crash reports, and basic device details, as described below.</li>
             </ul>
             <p>Nearby Village does not collect or process any payment or financial information, as all transactions occur offline between users and talents.</p>
 
@@ -82,22 +93,22 @@
             <ul>
                 <li>Your contact email address.</li>
                 <li>Your phone number.</li>
-                <li>Your apartment or unit number.</li>
-                <li>Your street number.</li>
+                <li>Your street address, if you are or have been a talent and have not removed it.</li>
             </ul>
-            <p>If you are listed as a talent, the name you provide for your listing (your own name or a business name, as you choose) is the minimum information visible to other users in your radius. Your street name is also shown unless you choose to hide it.</p>
+            <p>Your first name, last name, and city are the minimum information visible to other users in your radius if you are listed as a talent, together with the details you add to your listing.</p>
+            <p>Your postal code is never shown to anyone: we use it only to place you in your neighbourhood. A talent keeps their street address hidden unless they switch it on. If you are a customer who gave us a street address before, or you stop being a talent, it stays hidden and on file until you remove it in Contact Info or delete your account.</p>
             <div class="callout">
                 <p>Please note that most communications and transactions between users and talents occur outside the Nearby Village app (such as by phone or email). You are responsible for the information you share during those interactions.</p>
             </div>
 
             <h2>Data Sharing with Third Parties</h2>
-            <p>We do not sell or rent your personal information. We only share limited data with essential third-party service providers as necessary to operate and maintain core app functionality &mdash; including, but not limited to, cloud hosting, authentication, analytics and crash reporting, mapping, and communication services (such as Google Firebase, Stadia Maps, and Brevo).</p>
+            <p>We do not sell or rent your personal information. We only share limited data with essential third-party service providers as necessary to operate and maintain core app functionality &mdash; including, but not limited to, cloud hosting, authentication, analytics and crash reporting, mapping, and communication services (such as Google Firebase, Geoapify, and Brevo).</p>
             <p>These providers are bound by their own privacy policies and data protection obligations to safeguard your information and may only process it on our behalf for legitimate operational purposes. For example, when you send us feedback or a report, the message (and any screenshot you attach) passes through our email delivery provider, Brevo, to our support mailbox. Your account and listing data is stored in Canada. Some of our providers process personal information outside Canada, where it may be subject to local laws.</p>
             <p>We may also disclose information if required by law, such as in response to valid legal process, or when needed to protect someone's safety.</p>
-            <p>Location data is used only to provide proximity-based features within the app. Your address is converted to map coordinates using your phone's built-in address lookup service, and the neighbourhood map loads map tiles from Stadia Maps, which receives requests for the area shown on the map (not your name or account). We do not share location data with advertising providers.</p>
+            <p>Location data is used only to provide proximity-based features within the app. Your postal code is converted to map coordinates by Geoapify, which receives the postal code and, for talents, the street address so we can check the two match (not your name or account), and the neighbourhood map loads map tiles from Geoapify, which receives requests for the area shown on the map (also not your name or account). We do not share location data with advertising providers.</p>
 
             <h2>Data Security</h2>
-            <p>We take reasonable measures to help protect your personal information from unauthorized access, modification, or disclosure. No system is completely secure, and we cannot guarantee absolute security.</p>
+            <p>We implement reasonable administrative, technical, and physical safeguards to protect your personal information from unauthorized access, modification, or disclosure. No system is completely secure, and we cannot guarantee absolute security.</p>
 
             <h2>Your Rights</h2>
             <p>You have the right to:</p>
@@ -121,7 +132,7 @@
                 <li>Navigate to <strong>My Profile &rarr; Name &amp; Password</strong>.</li>
                 <li>Tap <strong>Delete Account</strong> and confirm your choice.</li>
             </ol>
-            <p>Once confirmed, your account and profile &mdash; including your name, email, phone number, address, profile photo, and the reviews other users have written about you &mdash; will be permanently deleted from our systems. This process is irreversible.</p>
+            <p>Once confirmed, your account and profile &mdash; including your name, email, phone number, address, profile and offering photos, and the reviews other users have written about you &mdash; will be permanently deleted from our systems. This process is irreversible.</p>
             <p>Reviews you have written about other users are not deleted when you delete your account. They remain visible with only your first name and the first letter of your last name. You can delete any of your reviews yourself before you delete your account. Usage and crash-report data collected by Google Firebase is not linked to your name, email address, or phone number, and is not removed when you delete your account.</p>
             <p>Apart from the reviews and usage data described above, we do not retain your personal data after account deletion, except where required by law (for example, for fraud prevention or accounting compliance). Any such retained data is stored securely and automatically deleted after the applicable retention period.</p>
             <p>If you experience any issues deleting your account, please contact us at <a href="mailto:support@nearbyvillage.ca" data-umami-event="Contact click" data-umami-event-location="page text">support@nearbyvillage.ca</a>.</p>
@@ -131,8 +142,8 @@
 
             <h2>Children's Privacy</h2>
             <p>Our service is not directed to individuals under the age of 18. We do not knowingly collect personal information from children.</p>
-            <p>If we learn that someone under 18 has created an account, we may delete the account and its personal information, except where we must keep information for legal or safety reasons.</p>
-            <p>Our Child Safety Policy explains our standards and how we respond to reports of child sexual abuse and exploitation: <a href="child_safety_policy.html" data-umami-event="Child Safety Policy click" data-umami-event-location="page text">read the Child Safety Policy</a>.</p>
+            <p>If we learn that someone under 18 has created an account, we will delete the account and its personal information, except where we must keep information for legal or safety reasons.</p>
+            <p>Our Child Safety Policy explains how we prevent and respond to child sexual abuse and exploitation: <a href="child_safety_policy.html" data-umami-event="Child Safety Policy click" data-umami-event-location="page text">read the Child Safety Policy</a>.</p>
 
             <h2>Changes to This Policy</h2>
             <p>We may update this Privacy Policy from time to time. We will post the updated policy in the app and on our website with a new date, and tell you about significant changes through an in-app notice or by email. Continued use of the app after such changes constitutes your acceptance of the new policy.</p>
@@ -145,7 +156,7 @@
     <footer>
         <div class="links">
             <a href="offer-services.html" data-umami-event="Offer services click" data-umami-event-location="footer">Offer services</a>
-            <a href="find-help.html" data-umami-event="Find help click" data-umami-event-location="footer">Find help</a>
+            <a href="find-help.html" data-umami-event="Find services click" data-umami-event-location="footer">Find services</a>
             <a href="services.html" data-umami-event="Services click" data-umami-event-location="footer">Services</a>
             <a href="faq.html" data-umami-event="FAQ click" data-umami-event-location="footer">FAQ</a>
             <a href="about.html" data-umami-event="About click" data-umami-event-location="footer">About</a>
@@ -159,5 +170,6 @@
         <small>&copy; 2026 Nearby Village. All rights reserved.</small>
     </footer>
     <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "25209b9ceb5647c0b08dbc9ea81604d3"}'></script><!-- End Cloudflare Web Analytics -->
+    <script src="nav.js" defer></script>
 </body>
 </html>

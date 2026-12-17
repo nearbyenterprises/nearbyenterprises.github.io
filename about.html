@@ -39,17 +39,21 @@
     <nav aria-label="Main">
         <div class="nav-inner">
             <a class="brand" href="/" data-umami-event="Brand click" data-umami-event-location="top bar">Nearby Village</a>
-            <div class="nav-links">
+            <div class="nav-links" id="site-menu">
                 <a href="/offer-services.html" data-umami-event="Offer services click" data-umami-event-location="top bar">Offer services</a>
-                <a href="/find-help.html" data-umami-event="Find help click" data-umami-event-location="top bar">Find help</a>
+                <a href="/find-help.html" data-umami-event="Find services click" data-umami-event-location="top bar">Find services</a>
+                <a href="/services.html" data-umami-event="Services click" data-umami-event-location="top bar">Services</a>
                 <a href="/faq.html" data-umami-event="FAQ click" data-umami-event-location="top bar">FAQ</a>
+                <a href="/about.html" aria-current="page" data-umami-event="About click" data-umami-event-location="top bar">About</a>
+                <a href="/contact.html" data-umami-event="Contact click" data-umami-event-location="top bar">Contact</a>
                 <a class="nav-ios" href="/#notify" data-umami-event="Get notified click" data-umami-event-location="top bar">iPhone user? Get notified</a>
-                <a class="btn btn-primary" href="/#get-app" data-app-link data-umami-event="Get the app click" data-umami-event-location="top bar">Get the app</a>
             </div>
+            <a class="btn btn-primary nav-cta" href="/#get-app" data-app-link data-umami-event="Get the app click" data-umami-event-location="top bar">Get the app</a>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Menu" data-umami-event="Menu toggle click" data-umami-event-location="top bar"><span></span></button>
         </div>
     </nav>
 
-    <header class="page-head">
+    <header class="page-head page-head-tight">
         <div class="container">
             <h1>About Nearby Village</h1>
             <p class="lead">A free app that starts with your neighbourhood.</p>
@@ -66,7 +70,7 @@
             <p>I believe there are many talented people in our city and many people who could use what they offer. Over the years I&rsquo;ve met small business owners who told me how costly advertising is, with no guarantee it brings in a single client. I&rsquo;ve also seen firsthand how hard it can be for immigrants to find work in their own field. Many people have skills they could earn income from, and Nearby Village is a place for them to be found by the people living around them.</p>
 
             <h2>What it is</h2>
-            <p>Nearby Village is a free app that starts with your neighbourhood. You can <a href="offer-services.html" data-umami-event="Offer services click" data-umami-event-location="about page">list a service you offer</a>, or <a href="find-help.html" data-umami-event="Find help click" data-umami-event-location="about page">look for help</a> from the people nearby. We&rsquo;re starting in Etobicoke, Toronto, and growing one neighbourhood at a time.</p>
+            <p>Nearby Village is a free app that starts with your neighbourhood. You can <a href="offer-services.html" data-umami-event="Offer services click" data-umami-event-location="about page">list a service you offer</a>, or <a href="find-help.html" data-umami-event="Find services click" data-umami-event-location="about page">look for services</a> from the people nearby. We&rsquo;re starting in Etobicoke, Toronto, and growing one neighbourhood at a time.</p>
 
             <div class="founder">
                 <img src="yulia-founder.jpg" alt="Yuliya, founder of Nearby Village" width="640" height="640" loading="lazy">
@@ -74,10 +78,12 @@
             </div>
 
             <h2>Keep exploring</h2>
+<div class="about-end">
             <div class="more-links">
                 <a href="offer-services.html" data-umami-event="Offer services click" data-umami-event-location="about page">Got a skill?<span>List your services for free</span></a>
-                <a href="find-help.html" data-umami-event="Find help click" data-umami-event-location="about page">Looking for help?<span>Find people nearby</span></a>
+                <a href="find-help.html" data-umami-event="Find services click" data-umami-event-location="about page">Looking for services?<span>Find people nearby</span></a>
                 <a href="faq.html" data-umami-event="FAQ click" data-umami-event-location="about page">Questions?<span>Cost, payments, devices and more</span></a>
+            </div>
             </div>
         </div>
     </main>
@@ -85,7 +91,7 @@
     <footer>
         <div class="links">
             <a href="offer-services.html" data-umami-event="Offer services click" data-umami-event-location="footer">Offer services</a>
-            <a href="find-help.html" data-umami-event="Find help click" data-umami-event-location="footer">Find help</a>
+            <a href="find-help.html" data-umami-event="Find services click" data-umami-event-location="footer">Find services</a>
             <a href="services.html" data-umami-event="Services click" data-umami-event-location="footer">Services</a>
             <a href="faq.html" data-umami-event="FAQ click" data-umami-event-location="footer">FAQ</a>
             <a href="about.html" data-umami-event="About click" data-umami-event-location="footer">About</a>
@@ -98,6 +104,7 @@
         </div>
         <small>&copy; 2026 Nearby Village. All rights reserved.</small>
     </footer>
+    <script src="nav.js" defer></script>
     <script src="app-links.js" defer></script>
     <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "25209b9ceb5647c0b08dbc9ea81604d3"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
